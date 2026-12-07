@@ -20,18 +20,9 @@ Modern work happens inside the browser—yet browsing, AI chat, research, workfl
 
 ---
 
-## 🎬 Demo Video
 
-<!--
-HOW TO ADD YOUR VIDEO ON GITHUB:
-1. Open README.md on GitHub and click the Edit (pencil) icon.
-2. Drag and drop your .mp4 / .mov demo file right below this comment.
-3. GitHub will upload it and generate a playable video link automatically.
-4. Remove this comment block and commit!
--->
 
-> **Demo Video Coming Here:** Upload/drag-and-drop your `.mp4` walkthrough into GitHub's README editor (or paste your YouTube/Loom link) so visitors see Enuros in action within 5 seconds.
-
+## 🎬 Demo Video :- https://drive.google.com/file/d/1FDMtRKC6KCl3TkMEMxnDVhfjkI9NonHc/view?usp=sharing
 ---
 
 ## ✨ Key Features
