@@ -1,0 +1,20 @@
+{
+  "name": "enuros",
+  "version": "1.0.0",
+  "description": "Enuros - AI Browser with Live Stream Powered by Groq Llama 3.2 Vision",
+  "scripts": {
+    "setup": "npm install && npm install --prefix server && npm install --prefix client && npm install --prefix mobile",
+    "start": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "npm start --prefix server",
+    "client": "npm run dev --prefix client",
+    "mobile:dev": "npm run dev --prefix mobile",
+    "mobile:build": "npm run build --prefix mobile",
+    "mobile:apk": "npm run build:apk --prefix mobile",
+    "electron:dev": "npm start",
+    "build:exe": "npm run build-exe --prefix client"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
