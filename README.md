@@ -2,7 +2,7 @@
 
 # Enuros (AimyBrowser)
 
-**An open-source AI-native browser, autonomous web agent runner, and real-time collaborative workspace across Desktop, Android, and Cloud.**
+**An AI-native browser application designed to bring browsing, AI assistance, research, automation, and collaboration into one unified environment — across Desktop, Android, and Cloud.**
 
 [![Ko-fi](https://img.shields.io/badge/Support%20on-Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/sandeep54823)
 [![Open Source](https://img.shields.io/badge/Open%20Source-Full--Stack-10B981?style=for-the-badge)](#)
@@ -30,30 +30,15 @@ HOW TO ADD YOUR VIDEO ON GITHUB:
 
 ## ✨ Key Features
 
-### 🌐 AI-Native Desktop Browser (`client/`)
-- **Multi-Tab & Multi-Window Workspace**: Drag-and-drop tab reordering, detachable tab windows, private browsing mode, custom search engines, and dark-mode injection.
-- **3 AI Modes Built Into the Browser**:
-  - **Browsing Agent**: Visual DOM element tagging + Puppeteer automation that clicks, scrolls, types, and completes tasks on live web pages.
-  - **Deep Research Mode**: Automated multi-step web research and synthesis.
-  - **AI Chat + Voice Input**: Fast conversational assistant with Whisper (`whisper-large-v3`) voice-to-text transcription and **Ollama** local LLM support.
-
-### 🤖 Autonomous Agents & 24/7 Scheduler (`server/`)
-- **Custom AI Agents**: Create agents with custom personas, system prompts, models, and multi-step workflows.
-- **Automated Scheduling**: Run agents manually or on `interval`, `daily`, `weekly`, `cron`, or `once` schedules via `node-cron`, complete with execution logs.
-- **Resilient Storage**: Syncs with Supabase and automatically falls back to local JSON storage (`server/localAgentStore.js`) so agents keep working even offline or before cloud setup.
-
-### 🔌 250+ App Integrations (`server/integrations/`)
-- **Composio + Native OAuth2 Connectors**: Connect **Gmail, Slack, Discord, GitHub, X/Twitter, Notion, Google Calendar, Google Sheets, YouTube**, and 250+ tools so agents can act across your apps.
-
-### 👥 Real-Time Workspaces, Channels & Co-Browsing
-- **Multiplayer Co-Browsing**: Stream live browser sessions over WebSockets (`server/cobrowse.js`) inside shared workspaces with transferable control between team members.
-- **Community & DMs**: Channels, direct messages, and email invitations powered by Supabase Realtime.
-
-### 📱 Cross-Platform Mobile App (`mobile/`)
-- **Android Mobile Client (Capacitor + React)**: Browse, chat with AI, manage tabs/history, trigger agents, and sync bookmarks and sessions with the desktop app.
-
-### 🔐 Multi-User Cloud Sync & Security (`supabase_schema.sql`)
-- **Strict Row Level Security (RLS)**: Per-user isolation for bookmarks, browsing history, searches, tabs, messages, settings, agents, and OAuth tokens.
+- **💬 Always-on-Screen AI Assistant**: A dedicated floating chatbox that stays accessible while you browse and work, supporting general-purpose AI conversations, voice-to-text input (Whisper), and local LLM (Ollama) support.
+- **🧭 Prompt-to-Browse**: Browse the internet using natural-language prompts instead of manually clicking through websites and menus.
+- **🔎 Deep Research**: Research topics in depth and generate context-aware answers grounded directly in the currently opened webpage.
+- **⚡ Browser Automation**: Automate prompt-based browsing workflows with visual DOM tagging and Puppeteer execution, eliminating repetitive manual interactions.
+- **🔌 100+ Tool Integrations**: Connect external apps and tools (Gmail, Slack, Discord, GitHub, X/Twitter, Notion, Google Calendar, Google Sheets, YouTube, and 250+ Composio/OAuth connectors) to extend what your agents can do.
+- **🤖 AI Agents & Scheduling**: Create custom AI agents with dedicated system prompts and multi-step workflows, assign them tasks, and run them manually or on automated schedules (`interval`, `daily`, `weekly`, `cron`, `once`).
+- **👥 Inbuilt Community**: Interact with other users, send direct messages, manage invitations, and create dedicated channels for group discussions right inside the browser.
+- **🤝 Collaborative Workspaces**: Create shared project workspaces with teammates and browse collaboratively in real time using live co-browsing and transferable control.
+- **📱 Cross-Platform & Cloud Sync**: Native desktop workspace (`Electron + React`), companion Android app (`Capacitor + React`), and multi-user Supabase sync protected by Row Level Security (RLS).
 
 ---
 
