@@ -6,7 +6,7 @@
 
 [![Ko-fi](https://img.shields.io/badge/Support%20on-Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/sandeep54823)
 [![Open Source](https://img.shields.io/badge/Open%20Source-Full--Stack-10B981?style=for-the-badge)](#)
-[![Built With](https://img.shields.io/badge/Electron%20%7C%20React%20%7C%20Capacitor%20%7C%20Node.js-3B82F6?style=for-the-badge)](#tech-stack)
+[![Cross Platform](https://img.shields.io/badge/Desktop%20%7C%20Android%20%7C%20Cloud-3B82F6?style=for-the-badge)](#key-features)
 
 [Why Enuros](#-why-enuros) • [Demo Video](#-demo-video) • [Features](#-key-features) • [Architecture](#-project-structure) • [Quick Start](#-setup) • [Work With Me](#-about-the-creator--open-to-opportunities) • [Support](#-support-the-project)
 
@@ -20,15 +20,16 @@ Modern work happens inside the browser—yet browsing, AI chat, research, workfl
 
 ---
 
+## 🎬 Demo Video
 
+- Watch the walkthrough: https://drive.google.com/file/d/1FDMtRKC6KCl3TkMEMxnDVhfjkI9NonHc/view?usp=sharing
 
-## 🎬 Demo Video :- https://drive.google.com/file/d/1FDMtRKC6KCl3TkMEMxnDVhfjkI9NonHc/view?usp=sharing
 ---
 
 ## ✨ Key Features
 
 ### 💬 Always-on-Screen AI Assistant
-Stay in flow with a dedicated floating AI chatbox that remains accessible alongside whatever you are working on. Ask questions, brainstorm ideas, summarize content, or dictate prompts hands-free using **Whisper (`whisper-large-v3`) voice-to-text**—powered by high-speed **Groq** inference or your own local **Ollama** models without switching tabs or losing context.
+Stay in flow with a dedicated floating AI chatbox that remains accessible alongside whatever you are working on. Ask questions, brainstorm ideas, summarize content, or dictate prompts hands-free with built-in **voice-to-text input** and flexible **cloud or local AI model** support—without switching tabs or losing context.
 
 ### 🧭 Prompt-to-Browse
 Replace manual searching, clicking, and multi-tab navigation with natural-language intent. Simply describe what you want to find or accomplish, and Enuros interprets your prompt, navigates directly to relevant pages, and drives the browsing session for you.
@@ -37,49 +38,36 @@ Replace manual searching, clicking, and multi-tab navigation with natural-langua
 Turn any open webpage into an interactive research assistant. Deep Research inspects the live page context and synthesizes structured, relevant answers around your topic—helping you digest documentation, articles, and complex web content in seconds rather than skimming dozens of sections manually.
 
 ### ⚡ Autonomous Browser Automation
-Eliminate repetitive manual web interactions. Using visual DOM element tagging (`server/tagger.js`) paired with Puppeteer execution (`server/agent.js`), Enuros identifies interactive elements on live pages and executes multi-step, prompt-driven browsing workflows (clicking, typing, scrolling, and navigating) with live status updates and pause/resume control.
+Eliminate repetitive manual web interactions. Through intelligent visual page understanding and automated browser execution, Enuros identifies interactive elements on live pages and performs multi-step, prompt-driven workflows—clicking, typing, scrolling, and navigating—with real-time status updates and pause/resume control.
 
 ### 🤖 Custom AI Agents & 24/7 Scheduling
-Design purpose-built AI agents tailored to your exact workflows—complete with custom personas, system prompts, model selection, and ordered workflow steps. Assign tasks manually or automate execution in the background via built-in scheduling (`interval`, `daily`, `weekly`, `cron`, or `once`), backed by execution logs and resilient local JSON fallback (`server/localAgentStore.js`).
+Design purpose-built AI agents tailored to your exact workflows—complete with custom personas, system prompts, model selection, and ordered workflow steps. Assign tasks manually or automate execution in the background via built-in scheduling (`interval`, `daily`, `weekly`, `cron`, or `once`), complete with execution logs and automatic local persistence fallback.
 
 ### 🔌 250+ External Tool Integrations
-Extend your agents beyond the browser by connecting your everyday productivity, communication, and developer stack. Powered by **Composio (`@composio/core`)** and native OAuth 2.0 connectors, Enuros supports **250+ external integrations **—including **Gmail, Slack, Discord, GitHub, X/Twitter, Notion, Google Calendar, Google Sheets, and YouTube**—enabling agents to read context and execute actions across your apps.
+Extend your agents beyond the browser by connecting your everyday productivity, communication, and developer stack. With unified OAuth 2.0 app connectivity, Enuros supports **250+ external integrations**—including **Gmail, Slack, Discord, GitHub, X/Twitter, Notion, Google Calendar, Google Sheets, and YouTube**—enabling agents to read context and execute real actions across your apps.
 
 ### 👥 Inbuilt Community & Channels
-Connect and collaborate without leaving your browser. Enuros includes a built-in community hub where users can interact, send direct messages, manage invitations, and create dedicated channels for topic- or team-based group conversations powered by **Supabase Realtime**.
+Connect and collaborate without leaving your browser. Enuros includes an integrated community hub where users can interact, send direct messages, manage invitations, and create dedicated channels for topic- or team-based group conversations with instant real-time messaging.
 
 ### 🤝 Real-Time Collaborative Workspaces & Co-Browsing
-Work side-by-side with teammates inside shared project workspaces. Launch live WebSocket-streamed **co-browsing sessions** (`server/cobrowse.js`) where participants view the same live browser session in real time and pass interactive control seamlessly between workspace leaders and members.
+Work side-by-side with teammates inside shared project workspaces. Launch live **co-browsing sessions** where participants view the same active browser session in real time and pass interactive control seamlessly between workspace leaders and members.
 
 ### 📱 Cross-Platform Desktop, Mobile & Cloud Sync
-- **Desktop Workspace (`client/`)**: Built with Electron and React, featuring drag-and-drop tab reordering, detachable tab windows, private browsing windows, customizable search engines, site permissions, and dark-mode injection.
-- **Android Companion App (`mobile/`)**: Built with Capacitor and React so you can browse, chat with AI, manage tabs/history, trigger agents, and access workspaces on the go.
-- **Multi-User Cloud Sync (`supabase_schema.sql`)**: Keeps bookmarks, browsing history, searches, tabs, messages, settings, and agents isolated and synchronized per user via **Supabase Row Level Security (RLS)**.
-
----
-
-## 🧱 Tech Stack
-
-| Layer | Technologies |
-| :--- | :--- |
-| **Desktop** | Electron, React 19, Vite, `@dnd-kit` |
-| **Mobile** | Capacitor 7 (Android), React 19, Vite |
-| **Backend** | Node.js, Express, WebSockets (`ws`), Puppeteer, `node-cron` |
-| **AI & Voice** | Groq API, Whisper (`whisper-large-v3`), Local LLM (Ollama) |
-| **Integrations** | `@composio/core`, OAuth 2.0 connectors |
-| **Database & Auth** | Supabase (PostgreSQL, Auth, Realtime, RLS) |
+- **Desktop Workspace (`client/`)**: Multi-tab browsing workspace with drag-and-drop tab reordering, detachable tab windows, private browsing windows, customizable search engines, site permissions, and dark-mode injection.
+- **Android Companion App (`mobile/`)**: Native mobile companion so you can browse, chat with AI, manage tabs and history, trigger agents, and access workspaces on the go.
+- **Multi-User Cloud Sync**: Keeps bookmarks, browsing history, searches, tabs, messages, settings, and agents isolated and synchronized per user across devices.
 
 ---
 
 ## 📁 Project Structure
 
 ```text
-├── client/                 # Electron + Vite + React desktop browser
-├── mobile/                 # Capacitor + Vite + React Android app
-├── server/                 # Express + WebSocket server, Puppeteer agent & scheduler
-│   └── integrations/       # Composio manager + native OAuth2 connectors
-├── supabase_schema.sql     # Complete multi-user Supabase schema & RLS policies
-└── integrations_schema.sql # Standalone agents & integrations schema
+├── client/                 # Desktop browser application & AI workspace UI
+├── mobile/                 # Android mobile companion application
+├── server/                 # Backend API, real-time messaging, automation & scheduler engine
+│   └── integrations/       # OAuth 2.0 & external app integration connectors
+├── supabase_schema.sql     # Multi-user database schema & row-level isolation policies
+└── integrations_schema.sql # Standalone agents & integrations database schema
 ```
 
 ---
@@ -96,7 +84,7 @@ Work side-by-side with teammates inside shared project workspaces. Launch live W
    - `client/.env` (from `client/.env.example`)
    - `mobile/.env` (from `mobile/.env.example`)
 
-3. **Initialize Supabase**: Run `supabase_schema.sql` in your Supabase SQL Editor.
+3. **Initialize Database**: Apply `supabase_schema.sql` in your cloud database SQL editor.
 
 ---
 
@@ -129,12 +117,12 @@ Work side-by-side with teammates inside shared project workspaces. Launch live W
 
 ## 💼 About the Creator & Open to Opportunities
 
-Hi, I'm a versatile builder with a **solopreneur mindset** who loves turning idea into real working model and wearing multiple hats across the entire lifecycle.
+Hi, I'm a versatile builder with a **solopreneur mindset** who loves turning ideas into real working products and wearing multiple hats across the entire lifecycle.
 
 I'm actively **open to work, founding-team roles, product/engineering opportunities, and freelance collaborations** where I can contribute across:
 - 🔍 **Identifying Market Gaps & Market Research** — spotting underserved user pain points and validating opportunities
 - 🧭 **Product Management & Strategic Planning** — defining roadmaps, prioritizing high-impact features, and aligning product with business goals
-- 🛠️ **Full-Stack Product Development** — shipping end-to-end across Desktop (Electron), Mobile (Capacitor/Android), Backend (Node.js/APIs), Databases (Supabase/PostgreSQL), and AI Agents
+- 🛠️ **Full-Stack Product Development** — shipping end-to-end across Desktop, Mobile, Backend APIs, Databases, and AI Agents
 - ⚙️ **Business Operations & Marketing Execution** — launching, positioning, growth experiments, and getting products into real users' hands
 
 **Let's connect:**
