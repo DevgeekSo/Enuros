@@ -128,7 +128,6 @@ I'm actively **open to work, founding-team roles, product/engineering opportunit
 **Let's connect:**
 - GitHub: [@DevgeekSo](https://github.com/DevgeekSo)
 - LinkedIn: (https://www.linkedin.com/in/sandy-kumar-7060043b7/)
-- Email: `your-email@example.com`
 
 ---
 
