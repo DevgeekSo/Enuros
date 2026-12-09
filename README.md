@@ -42,8 +42,8 @@ Eliminate repetitive manual web interactions. Using visual DOM element tagging (
 ### 🤖 Custom AI Agents & 24/7 Scheduling
 Design purpose-built AI agents tailored to your exact workflows—complete with custom personas, system prompts, model selection, and ordered workflow steps. Assign tasks manually or automate execution in the background via built-in scheduling (`interval`, `daily`, `weekly`, `cron`, or `once`), backed by execution logs and resilient local JSON fallback (`server/localAgentStore.js`).
 
-### 🔌 100+ External Tool Integrations
-Extend your agents beyond the browser by connecting your everyday productivity, communication, and developer stack. Powered by **Composio (`@composio/core`)** and native OAuth 2.0 connectors, Enuros supports **100+ external integrations (250+ Composio toolkits)**—including **Gmail, Slack, Discord, GitHub, X/Twitter, Notion, Google Calendar, Google Sheets, and YouTube**—enabling agents to read context and execute actions across your apps.
+### 🔌 250+ External Tool Integrations
+Extend your agents beyond the browser by connecting your everyday productivity, communication, and developer stack. Powered by **Composio (`@composio/core`)** and native OAuth 2.0 connectors, Enuros supports **250+ external integrations **—including **Gmail, Slack, Discord, GitHub, X/Twitter, Notion, Google Calendar, Google Sheets, and YouTube**—enabling agents to read context and execute actions across your apps.
 
 ### 👥 Inbuilt Community & Channels
 Connect and collaborate without leaving your browser. Enuros includes a built-in community hub where users can interact, send direct messages, manage invitations, and create dedicated channels for topic- or team-based group conversations powered by **Supabase Realtime**.
