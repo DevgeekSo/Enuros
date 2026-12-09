@@ -1,6 +1,6 @@
 <div align="center">
 
-# Enuros (AimyBrowser)
+# Enuros (Ai browser)
 
 **An AI-native browser workspace engineered to bring intelligent web browsing, context-aware research, autonomous browser automation, multi-tool AI agents, and real-time team collaboration into one unified environment — across Desktop, Android, and Cloud.**
 
